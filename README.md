@@ -159,13 +159,13 @@ For the Szélessáv OpenWrt Smart Home firmware:
 cd /lib/domoticz/plugins
 ```
 
-Clone this repository using the URL shown under the GitHub **Code** button:
+Clone the repository:
 
 ```bash
-git clone <repository-url> Domoticz-Fronius
+git clone https://github.com/szelessavalapitvany/Domoticz-Fronius-Extended.git
 ```
 
-Replace `<repository-url>` with the actual HTTPS clone URL before running the command. Alternatively, extract the repository into a single plugin subdirectory containing `plugin.py` and the supplied translation files. Restart Domoticz.
+Alternatively, extract the repository into a single plugin subdirectory containing `plugin.py` and the supplied translation files. Restart Domoticz.
 
 **Existing Fronius HTTP installations:** read the migration section below before installing a second copy.
 
@@ -331,7 +331,7 @@ For an existing Git installation, navigate to the actual plugin directory and ru
 git pull
 ```
 
-Restart Domoticz. For the default installation described above, the directory is `/lib/domoticz/plugins/Domoticz-Fronius` on the Szélessáv firmware.
+Restart Domoticz. For the default installation described above, the directory is `/lib/domoticz/plugins/Domoticz-Fronius-Extended` on the Szélessáv firmware.
 
 The plugin retains the original hardware key `FroniusHttp` and recognizes legacy DeviceIDs `F_IDC`, `F_IAC`, `F_FAC`, `F_UAC`, `F_UDC`, `F_PAC` and `FV_POWER`. To retain IDX values and measurement history, do not delete the existing hardware or its devices.
 
@@ -519,13 +519,13 @@ Szélessáv OpenWrt Okos Otthon firmware esetén:
 cd /lib/domoticz/plugins
 ```
 
-Klónozd ezt a repositoryt a GitHub **Code** gombja alatt található URL használatával:
+Klónozd a GitHub repositoryt:
 
 ```bash
-git clone <repository-url> Domoticz-Fronius
+git clone https://github.com/szelessavalapitvany/Domoticz-Fronius-Extended.git
 ```
 
-A `<repository-url>` helyére a tényleges HTTPS klónozási URL-t írd a parancs futtatása előtt. Alternatív megoldásként csomagold ki a repositoryt egyetlen plugin-alkönyvtárba, amely a `plugin.py` és a mellékelt nyelvi fájlokat tartalmazza. Indítsd újra a Domoticzot.
+Alternatív megoldásként csomagold ki a repositoryt egyetlen plugin-alkönyvtárba, amely a `plugin.py` és a mellékelt nyelvi fájlokat tartalmazza. Indítsd újra a Domoticzot.
 
 **Meglévő Fronius HTTP telepítés esetén:** második példány telepítése előtt olvasd el az átállásról szóló fejezetet.
 
@@ -691,7 +691,7 @@ Meglévő Git-alapú telepítés esetén lépj be a tényleges plugin-könyvtár
 git pull
 ```
 
-Indítsd újra a Domoticzot. A fent ismertetett alapértelmezett telepítés könyvtára a Szélessáv firmware esetén `/lib/domoticz/plugins/Domoticz-Fronius`.
+Indítsd újra a Domoticzot. A fent ismertetett alapértelmezett telepítés könyvtára a Szélessáv firmware esetén `/lib/domoticz/plugins/Domoticz-Fronius-Extended`.
 
 A plugin megtartja az eredeti `FroniusHttp` hardverkulcsot, és felismeri a korábbi `F_IDC`, `F_IAC`, `F_FAC`, `F_UAC`, `F_UDC`, `F_PAC` és `FV_POWER` DeviceID-ket. Az IDX-azonosítók és mérési előzmények megőrzése érdekében ne töröld a meglévő hardvert vagy annak eszközeit.
 
