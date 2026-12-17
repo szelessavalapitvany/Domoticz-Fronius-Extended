@@ -24,6 +24,10 @@ A compatible existing Domoticz P1 Smart Meter can be used instead of the native 
 
 Developed by the **Szélessáv Foundation** as part of the Szélessáv Smart Home project.
 
+![Fronius inverter extended - Domoticz dashboard](docs/dashboard.png)
+
+*Screenshot from a test installation without an active inverter connection; zero values are not live measurements.*
+
 ### Important – Energy monitoring capabilities
 
 | Function | Inverter only | Fronius meter via PowerFlow | Domoticz P1 meter |
@@ -171,6 +175,8 @@ Alternatively, extract the repository into a single plugin subdirectory containi
 
 ### Configuration
 
+![Fronius inverter extended - Hardware configuration](docs/hardware.png)
+
 Open **Setup → Hardware** in Domoticz and select **Fronius inverter extended**.
 
 | Parameter | Description | Default |
@@ -215,6 +221,8 @@ The following devices are marked as favorites when first created:
 *Preferred legacy Unit on a clean installation; existing installations may use a different Unit. Existing favorites are not overwritten. Grid import and export devices may be added manually. Without a meter, the ratios do not provide meaningful values.
 
 ### Available devices
+
+![Fronius inverter extended - Available devices](docs/devices.png)
 
 | Unit | Device | Unit of measurement |
 |---:|---|---|
@@ -384,6 +392,10 @@ A Fronius saját mérője helyett a Domoticz rendszerben már rendelkezésre ál
 
 A fejlesztést a **Szélessáv Közhasznú Alapítvány** végzi a Szélessáv Okos Otthon projekt keretében.
 
+![Fronius inverter extended - Domoticz kezelőfelület](docs/dashboard.png)
+
+*Aktív inverterkapcsolat nélküli teszttelepítés képernyőképe; a nulla értékek nem aktuális mérési adatok.*
+
 ### Fontos – Az energetikai monitorozás lehetőségei
 
 | Funkció | Csak inverter | Fronius mérő PowerFlow adatokkal | Domoticz P1 mérő |
@@ -531,6 +543,8 @@ Alternatív megoldásként csomagold ki a repositoryt egyetlen plugin-alkönyvt�
 
 ### Beállítás
 
+![Fronius inverter extended - Hardverbeállítások](docs/hardware.png)
+
 A Domoticz **Beállítás → Hardver** menüpontjában válaszd ki a **Fronius inverter extended** hardvertípust.
 
 | Paraméter | Leírás | Alapértelmezett érték |
@@ -575,6 +589,8 @@ Első létrehozásukkor az alábbi eszközök automatikusan kedvencek lesznek:
 *Új telepítéskor előnyben részesített korábbi Unit-szám; meglévő telepítésnél eltérhet. A meglévő kedvenceket a plugin nem írja felül. A vételezett és visszatáplált teljesítmény manuálisan hozzáadható a dashboardhoz. Mérő nélkül az arányszámok nem szolgáltatnak értelmezhető adatot.
 
 ### Elérhető eszközök
+
+![Fronius inverter extended - Elérhető eszközök](docs/devices.png)
 
 | Unit | Eszköz | Mértékegység |
 |---:|---|---|
